@@ -8,12 +8,15 @@ algorithm creators
 
 The use of encryption may seem overkill . Who cares to steal the firmware from the air, you may ask.
 In most cases the answer is nobody.
-But for a commercial project this can be a real concern. And it turns out,  even for a completely open
+But for a commercial project this can be a real concern.
+
+And it turns out,  even for a completely open
 source project the use of encryption is essential. The reason is that without encryption,
 the bootloader can easily be fooled to upload any code -by anyone- in the RF module's distance range.
 This can be done on purpose or even accidentally, if for example someone (or you) try to upload
 code to another module.
-Note how different are bootloaders such as optiboot or atmegaboot.
+
+Notice how different are bootloaders such as optiboot or atmegaboot.
 They don't need encryption, because code is transfered by wire, and
 physical access to the module is required.
 
