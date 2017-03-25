@@ -22,12 +22,15 @@ We need to access the reset button (we need to go to the roof!).
 
 rfboot is avoids this type of failure :
 
-1.  If the upload process is interrupted, rfboot detects it and waits for new firmware.
+- If the upload process is interrupted, rfboot detects it and waits for new firmware.
+
 - At the event of a power loss or MCU reset while programming, when the power comes back rfboot
 will detect the corrupted code and stays waiting for new firmware. When eventually the upload
 process finishes correctly, only then rfboot gives control to the application
+
 - rfboot enables the watchdog timer before the application starts. If for some reason the
 application is malfunctioning, watchdog timer will eventually reset the device allowing to reprogram it
+
 - Every time rftool creates a new empty project, gives unique channel, syncword, and XTEA
 key to the project. This is in turn makes impossible to send the code to the wrong device. 
 Even if we work in parallel with multiple modules, the code always goes to the correct MCU 
