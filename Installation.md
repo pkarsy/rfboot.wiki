@@ -17,11 +17,13 @@ robust module on a custom PCB.
 
 # Target (your electronics project)
 
-## At the moment atmega328p is only supported. This  includes a bare atmega328 with some caps etc. It also includes
+## MCU
+At the moment only atmega328p is supported. This  includes a bare atmega328 with some caps etc. It also includes
 many arduino/ arduino clones. A very well suited arduino is the ProMini 3.3V. It has 3.3 regulator and can directly drive the CC1101 without level converters. It can powered directly from a Lithium cell, making it ideal for prototyping
 Very Importand: You need an ISP programmer (usbasp, usbtiny etc) to burn the bootloader , the first time inside the atmega chip. After that no wires are required.
 
 
-## CC1101 rf module. In order to communicate with and upload code to MCU, the usb2rf module must be attached to the PC. See README in the usb2rf folder
+## RF module
+CC1101 rf module. In order to communicate with and upload code to MCU, the usb2rf module must be attached to the PC. See README in the usb2rf folder
 
 - The rftool software must be installeed somewere to the PC
