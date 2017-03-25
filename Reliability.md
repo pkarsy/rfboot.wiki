@@ -40,4 +40,5 @@ Always test the firmware before uploading in the field.
 
 - Every time rftool creates a new empty project, gives unique channel, syncword, and XTEA
 key to the project. This is in turn makes impossible to send the code to the wrong device. 
-Even if we work in parallel with multiple modules, the code always goes to the correct MCU 
+Even if we work in parallel with multiple modules, the code always goes to the correct MCU. One
+of the video tutorials shows exactly this.
