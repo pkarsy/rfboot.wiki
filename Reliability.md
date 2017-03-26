@@ -7,8 +7,8 @@ repeat the process until we succeed.
 
 Here is explained what rfboot does to accomplish this job
 
-At first, a bootloader runs only at power on or after a MCU Reset.
-This means that the application must implement a mechanism to software reset the MCU, whenever
+At first, a bootloader runs only at power on or after a MCU Reset. The aproach we take here is
+that the application must implement a mechanism to software reset the MCU, whenever
 we need to update the firmware. A simple solution is to listen for incoming RF packets.
 When a incoming packet contains exactly the string ie "Reset" then the application resets
 the device giving control to rfboot.
@@ -21,7 +21,7 @@ times, without any need to even touch the device. if however the device for some
 stops responding to the reset request, then it is impossible to reprogram it remotely.
 We need to access the reset button (we need to go to the roof !).
 
-rfboot avoids this type of failure with some precautions :
+rfboot avoids this type of failure with the following precautions :
 
 - If the upload process is interrupted, rfboot detects it and waits for new firmware.
 
@@ -30,15 +30,16 @@ will detect the corrupted code and stays waiting for new firmware. When -eventua
 process finishes correctly, only then rfboot gives control to the application
 
 - If the upload process is finished correctly but some packet arrived with some wrong bytes, rfboot
-will detect that the flashed firmware has not correct CRC, and of course does not start the application
-waiting for new firmware
+will detect that the flashed firmware does not have correct CRC, and of course it does not start the application.
+It is waiting for new firmware.
 
 - rfboot enables the watchdog timer before the application starts. If for some reason the
 application is malfunctioning, watchdog timer will eventually reset the device allowing to reprogram it.
-**Note: If the malfunctioning code happen to reset the watchdog periodically, then you are locked out.**
-Always test the firmware before uploading in the field. 
+**Note: If the malfunctioning code happens to reset the watchdog periodically, then you are locked out.
+Always test the firmware before uploading in the field.**
+Also it good to have an indepentend way to reset the mcu
 
 - Every time rftool creates a new empty project, gives unique channel, syncword, and XTEA
-key to the project. This is in turn makes impossible to send the code to the wrong device. 
+key to the project. This is in turn makes it impossible to send the code to the wrong device. 
 Even if we work in parallel with multiple modules, the code always goes to the correct MCU. One
 of the video tutorials shows exactly this.
