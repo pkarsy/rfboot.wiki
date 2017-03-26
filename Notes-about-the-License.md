@@ -1,6 +1,6 @@
-Rfboot is Licensed under GPLv3 and this is compatible with the CC1101 panStamp library witch is LGPLv3
+Rfboot is Licensed under GPLv3.
 
-This is a topic I don't feel confident with. The following
+This is a topic I don't feel confident with. And the following
 notes are not modifications to the rfboot license, but a summary of what I understand,
 with the hope that someone with more knowledge will help me correct any misunderstandings
 
