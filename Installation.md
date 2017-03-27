@@ -7,7 +7,7 @@ the process is simple
 ### Operating System
 First of all a linux PC is needed, for the development. I don't use Windows neither MAC
 and is very difficult for me to support another platform. You can use VirtualBox if
-you really need to use rfboot from windows. Or mabe someone will do the porting (seems hard).
+you really need to use rfboot from windows. Or maybe someone will do the porting (seems hard).
 I tried with Virtualbox (a Linux Mint 17.3 image) and is working perfectly.
 
 See [Working from Virtualbox](https://github) NOT READY
