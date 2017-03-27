@@ -4,9 +4,25 @@ the process is simple
 
 # Software/PC side
 
+### Operating System
 First of all a linux PC is needed, for the development. I don't use Windows neither MAC
-and is very hard for me to support another platform. You can use VirtualBox if
+and is very difficult for me to support another platform. You can use VirtualBox if
 you really need to use rfboot from windows. Or mabe someone will do the porting (seems hard).
+I tried with Virtualbox (a Linux Mint 17.3 image) and is working perfectly.
+
+See [Working from Virtualbox](https://github) NOT READY
+
+### Software setup
+I did all development on a Linux Mint 17 box. Probably you need to adapt the procedure for your
+environment.
+You need the **avr compiler** and **arduino core files**
+
+sudo apt-get update ; sudo apt-get upgrade
+sudo apt-get install arduino-core arduino-mk   # Installs also avr compiler and avr-libc
+sudo apt-get install geany # A programmers editor. You can use another. But the instructions here is for geany
+
+
+Basically you need to download the rfboot folder with 
 
 # usb2rf module
 
