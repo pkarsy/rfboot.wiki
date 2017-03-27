@@ -12,10 +12,9 @@ You need to:
 
 ### Operating System
 First of all a linux PC is needed, for the development. I don't use Windows neither MAC
-and is very difficult for me to support another platform. Raspbian should work as it is basically debian linux
-but it is too weak to be recommended for develepers. You can use VirtualBox if
+and is very difficult for me to support another platform. You can use VirtualBox if
 you really need to use rfboot from Windows or Mac. 
-I tried with Virtualbox (a Linux Mint 17.3 image) and is working perfectly.
+I tried with Virtualbox (a Linux Mint 17.3 image) and it is working perfectly.
 
 See [Working from Virtualbox](https://github) NOT READY
 
@@ -25,15 +24,23 @@ with linux and especially the command line the problem remains.
 ### Software setup
 I did all development on a Linux Mint 17 box. Probably you need to adapt the procedure for your
 environment.
-You need the **avr compiler** and **arduino core files**
 
-sudo apt-get update ; sudo apt-get upgrade # **this is recommended anyway**
-sudo apt-get install arduino-core arduino-mk   # Installs also avr compiler and avr-libc
-sudo apt-get install geany # A programmers editor. You can use another. The instructions and videos in this site is for geany
+sudo apt-get update ; sudo apt-get upgrade # **this is recommended before start**
+sudo apt-get install arduino-core arduino-mk   # Also installs avr compiler and avr-libc
+sudo apt-get install geany # A programmers editor. You can use another if you like. The instructions and videos in this site is for geany
 sudo apt-get install git # To easily download rfboot. You can skip this if you use the 'Download ZIP' button
-ofgithub
+of github
 
-download the rfboot repository in your PC. Place it in some relatively safe place in your PC. 
+download the rfboot repository in your PC. Place it in some relatively safe place in your PC like ~/programming/rfboot
+The "rftool" utility needs to be in the PATH.
+cd ~/bin # if the ~/bin does not exist "mkdir ~/bin" and then logout and login again
+chmod +x ~/programming/rfboot/rftool/rftool
+ln -s ~/programming/rfboot/rftool/rftool # if you have a 64bit linux or
+
+or
+
+chmod +x ~/programming/rfboot/rftool/rftool32
+ln -s ~/programming/rfboot/rftool/rftool32 rftool # if you have a 32bit linux
 
 ***
 
