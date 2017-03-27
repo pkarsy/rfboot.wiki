@@ -23,10 +23,16 @@ MCU even if you happen to have 10 open projects in the editor.
 The first installation can be a problem however. Certainly a user should be familiar with basic concepts of MCU (and bootloaders) before try to use a different bootloader than the stock one witch is coming with the Arduinos for example.
 
 ### Arduino and rfboot
-Generally speaking a bootloader is code agnostic. You can upload any firmware written in C or assembler or Arduino (Which uses the c++ compiler). Arduino is a first class citizen in this case.
+Generally speaking a bootloader is code agnostic. You can upload any firmware written in C or assembler or Arduino (Which uses the c++ compiler). Arduino is a first class citizen in this case. The arduino IDE is not
+used however. Instead the excelllent arduino-makefile is used, witch gives us the power to use any editor. The examples in this site use the **geany** editor, but obvioulsy you can use another.
+
 "rftool create ProjectName" creates a new arduino project with unique RF channel and SyncWord (To prevent RF collitions with other modules) and a unique XTEA key. All this customization is saved in the app_settings.h
-file inside the project's folder. a "make xtal" burns the bootloader to the target MCU.
-From now on a "make send" send the code to the module wirelesly. Most editors can be customized to execute such commands with a click (See Video).
+file inside the project's folder.
+
+A "make xtal" burns the bootloader to the target MCU. This is done once.
+
+From now on a "make send" sents the code to the module wirelesly. Most editors can be customized to execute such commands with a click (See Video).
+Much more details on this topic in [The first project](https://not-ready)NOT READY
 
 ***
 
