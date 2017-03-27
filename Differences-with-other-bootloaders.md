@@ -13,11 +13,13 @@ compared to optiboot(512 bytes). However what is important is the **free** space
 - rfboot : 32-4 = 28 Kbytes, wich is not as good as 31.5Kbytes but it is OK. If a project really needs more than 28Kb, then it probably needs another MCU anyway.
 
 ### MCU interface
-optiboot/atmegaboot uses Serial connection, while rfboot uses SPI to communicate with the CC1101 chip. This can be a plus or minus, if other components of your project compete for these recourses.
+optiboot/atmegaboot uses Serial connection, while rfboot uses SPI to communicate with the CC1101 chip. This can be a plus or minus, if other components of your project compete for these recourses. One noteworthy case is if your project uses a serial module like a GSM modem or a GPS module. They can attached to the fast hardware serial port without the need for a Software Serial library. If you ever used one, you know they are slow, especially at 8MHz clock rate. SPI on the other hand is easier to work with multiple devices, and there are also Software SPI
+solutions (see Arduino shiftOut() )
 
-### friendliness
-Certainly a user should be familiar with basic concepts of MCU before try to use a different bootloader than
-the stock one witch is coming with ProMini for example. 
+### Easy of use
+Certainly a user should be familiar with basic concepts of MCU (and bootloaders) before try to use a different bootloader than the stock one witch is coming with the Arduinos for example. 
+
+***
 
 #differences with other bootloaders
 
