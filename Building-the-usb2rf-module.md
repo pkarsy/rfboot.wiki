@@ -9,5 +9,5 @@ Lets start with the simplest option, a module with :
 - Some Female-to-Female jumper wires
 
 # FTDI module
-
+![FTDI](https://github.com/pkarsy/rfboot/wiki/FTDI.jpg)
 to be continued
