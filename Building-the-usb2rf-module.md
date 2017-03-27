@@ -8,6 +8,8 @@ Lets start with the simplest option, a module with :
 - CC1101 RF module
 - Some Female-to-Female jumper wires
 
-# FTDI module
+## FTDI module
 ![FTDI](https://github.com/pkarsy/rfboot/wiki/FTDI.jpg)
-to be continued
+
+## A ProMini 3.3V
+![Pro Mini 3.3](https://github.com/pkarsy/rfboot/wiki/ProMini33.jpg)
