@@ -6,27 +6,36 @@ You need to:
 - Build the usb2rf module (Connects to a USB port of the PC) 
 - Build your target module(your project) with rfboot as bootloader
 
-# Software/PC side
+***
+
+# Software
 
 ### Operating System
 First of all a linux PC is needed, for the development. I don't use Windows neither MAC
-and is very difficult for me to support another platform. You can use VirtualBox if
-you really need to use rfboot from windows. Or maybe someone will do the porting (seems hard).
+and is very difficult for me to support another platform. Raspbian should work as it is basically debian linux
+but it is too weak to be recommended for develepers. You can use VirtualBox if
+you really need to use rfboot from Windows or Mac. 
 I tried with Virtualbox (a Linux Mint 17.3 image) and is working perfectly.
 
 See [Working from Virtualbox](https://github) NOT READY
+
+Of course if you are unfamiliar
+with linux and especially the command line the problem remains.
 
 ### Software setup
 I did all development on a Linux Mint 17 box. Probably you need to adapt the procedure for your
 environment.
 You need the **avr compiler** and **arduino core files**
 
-sudo apt-get update ; sudo apt-get upgrade
+sudo apt-get update ; sudo apt-get upgrade # **this is recommended anyway**
 sudo apt-get install arduino-core arduino-mk   # Installs also avr compiler and avr-libc
-sudo apt-get install geany # A programmers editor. You can use another. But the instructions here is for geany
+sudo apt-get install geany # A programmers editor. You can use another. The instructions and videos in this site is for geany
+sudo apt-get install git # To easily download rfboot. You can skip this if you use the 'Download ZIP' button
+ofgithub
 
+download the rfboot repository in your PC. Place it in some relatively safe place in your PC. 
 
-Basically you need to download the rfboot folder with 
+***
 
 # usb2rf module
 
@@ -34,6 +43,7 @@ To build the usb2rf module you need an FTDI module a ProMini 3.3V and a CC1101 m
 More information on this in rfboot/usb2rf folder. There, you can also find information on building a more
 robust module on a custom PCB.
 
+***
 
 # Target (your electronics project)
 
