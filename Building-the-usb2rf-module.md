@@ -13,3 +13,6 @@ Lets start with the simplest option, a module with :
 
 ## A ProMini 3.3V
 ![Pro Mini 3.3](https://github.com/pkarsy/rfboot/wiki/ProMini33.jpg)
+
+## A cc1101 module
+![CC1101](https://github.com/pkarsy/rfboot/wiki/images/cc1101.jpg)
