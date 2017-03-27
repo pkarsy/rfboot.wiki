@@ -17,9 +17,16 @@ optiboot/atmegaboot uses Serial connection, while rfboot uses SPI to communicate
 solutions (see Arduino shiftOut() )
 
 ### Easy of use
-Certainly a user should be familiar with basic concepts of MCU (and bootloaders) before try to use a different bootloader than the stock one witch is coming with the Arduinos for example. 
+
+The daily use of rfboot is surprisingly simple. Edit the code click "send" and the code is sent to the correct
+MCU even if you happen to have 10 open projects in the editor.
+The first installation can be a problem however. Certainly a user should be familiar with basic concepts of MCU (and bootloaders) before try to use a different bootloader than the stock one witch is coming with the Arduinos for example.
+
+### Arduino and rfboot
+Generally speaking a bootloader is code agnostic. You can upload any firmware written in C or assembler or Arduino (Which uses the c++ compiler). I personaly prefer to write applications for arduino. The Arduino IDE
+is not easy to work with
 
 ***
 
-#differences with other bootloaders
-
+# Differences with wireless bootloaders
+In fact i have no 
