@@ -28,8 +28,11 @@ Although the source code is a standard Arduino project you need to install the l
 **usb2rf.hex** file.
 
 Installing the firmware.
+
 adduser myUserName dialout.
-If you are not already a member of dialout, you need to logout and login
+
+If you are not already a member of dialout, you need to logout and login, otherwise you will not have access to
+the serial port and the next commands will fail.
 
 Open a terminal
 tail -f /var/log/syslog
