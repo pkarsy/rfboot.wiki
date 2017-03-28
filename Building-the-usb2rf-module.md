@@ -24,7 +24,7 @@ Here is the final result
 
 Now the firmware needs to be uploaded. Again this need to be done only once.
 Although the source code is a standard Arduino project you need to install the libraries
-**"AltSoftSerial"** and **"DigitalWriteFast"**. For the lazy there is precompiled the
+**[AltSoftSerial](https://github.com/PaulStoffregen/AltSoftSerial)** and **"DigitalWriteFast"**. For the lazy there is precompiled the
 **usb2rf.hex** file.
 
 Installing the firmware.
