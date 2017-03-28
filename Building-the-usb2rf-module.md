@@ -3,7 +3,7 @@ update the firmware
 
 Building the usb2rf module needs a little time but it needs to be done only once.
 
-Through you can build one module based on a custom PCB, it is recommended to build a simple one with some jumper 
+Through you can build one module based on a custom PCB, it is recommended to build a simple one with some jumper wires.
 
 Lets start with the simplest option, a module with :
 - A FTDI module
@@ -25,9 +25,10 @@ Here is the final result
 Now the firmware needs to be uploaded. Again this need to be done only once.
 Although the source code is a standard Arduino project you need to install the libraries
 **[AltSoftSerial](https://github.com/PaulStoffregen/AltSoftSerial)** and **"DigitalWriteFast"**. For the lazy there is precompiled the
-**usb2rf.hex** file.
 
-Installing the firmware.
+**usb2rf.hex** file in the usb2rf folder
+
+## Installing the firmware.
 
 adduser myUserName dialout.
 
