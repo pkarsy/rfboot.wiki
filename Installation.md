@@ -55,9 +55,8 @@ or
 # usb2rf module
 
 To build the usb2rf module you need an FTDI module a ProMini 3.3V and a CC1101 module and some jumper wires.
-More information on this in rfboot/usb2rf folder. There, you can also find information on building a more
-robust module on a custom PCB.
-[usb2rf module](https://github.com/pkarsy/rfboot/wiki/Building-the-usb2rf-module)
+More information on 
+### [usb2rf module](https://github.com/pkarsy/rfboot/wiki/Building-the-usb2rf-module)
 
 ***
 
