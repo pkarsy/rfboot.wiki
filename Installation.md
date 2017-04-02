@@ -27,28 +27,28 @@ environment.
 
 sudo apt-get update ; sudo apt-get upgrade **# this is recommended before start**
 
-sudo apt-get install arduino-core arduino-mk   # Also installs avr compiler and avr-libc
+> sudo apt-get install arduino-core arduino-mk   # Also installs avr compiler and avr-libc
 
-sudo apt-get install geany # A programmers editor. You can use another if you like.
+> sudo apt-get install geany # A programmers editor. You can use another if you like.
 
-# The instructions and videos in this site is for geany
+### The instructions and videos in this site is for geany
 
-sudo apt-get install git # To easily download rfboot.
+> sudo apt-get install git # To easily download rfboot.
 
-# You can skip this if you use the 'Download ZIP' button
+### You can skip this if you use the 'Download ZIP' button
 of github
 
 download the rfboot repository in your PC. Place it in some relatively safe place in your PC like ~/programming/rfboot
 The "rftool" utility needs to be in the PATH.
-cd ~/bin # if the ~/bin does not exist "mkdir ~/bin" and then logout and login again
-chmod +x ~/programming/rfboot/rftool/rftool
-ln -s ~/programming/rfboot/rftool/rftool # if you have a 64bit linux
+> cd ~/bin # if the ~/bin does not exist "mkdir ~/bin" and then logout and login again
+> chmod +x ~/programming/rfboot/rftool/rftool
+> ln -s ~/programming/rfboot/rftool/rftool # if you have a 64bit linux
 
 or
 
-chmod +x ~/programming/rfboot/rftool/rftool32
+> chmod +x ~/programming/rfboot/rftool/rftool32
 
-ln -s ~/programming/rfboot/rftool/rftool32 rftool # if you have a 32bit linux
+> ln -s ~/programming/rfboot/rftool/rftool32 rftool # if you have a 32bit linux
 
 ***
 
