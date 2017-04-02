@@ -25,21 +25,29 @@ with linux and especially the command line the problem remains.
 I did all development on a Linux Mint 17 box. Probably you need to adapt the procedure for your
 environment.
 
-sudo apt-get update ; sudo apt-get upgrade # **this is recommended before start**
+sudo apt-get update ; sudo apt-get upgrade **# this is recommended before start**
+
 sudo apt-get install arduino-core arduino-mk   # Also installs avr compiler and avr-libc
-sudo apt-get install geany # A programmers editor. You can use another if you like. The instructions and videos in this site is for geany
-sudo apt-get install git # To easily download rfboot. You can skip this if you use the 'Download ZIP' button
+
+sudo apt-get install geany # A programmers editor. You can use another if you like.
+
+# The instructions and videos in this site is for geany
+
+sudo apt-get install git # To easily download rfboot.
+
+# You can skip this if you use the 'Download ZIP' button
 of github
 
 download the rfboot repository in your PC. Place it in some relatively safe place in your PC like ~/programming/rfboot
 The "rftool" utility needs to be in the PATH.
 cd ~/bin # if the ~/bin does not exist "mkdir ~/bin" and then logout and login again
 chmod +x ~/programming/rfboot/rftool/rftool
-ln -s ~/programming/rfboot/rftool/rftool # if you have a 64bit linux or
+ln -s ~/programming/rfboot/rftool/rftool # if you have a 64bit linux
 
 or
 
 chmod +x ~/programming/rfboot/rftool/rftool32
+
 ln -s ~/programming/rfboot/rftool/rftool32 rftool # if you have a 32bit linux
 
 ***
