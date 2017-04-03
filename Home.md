@@ -1,1 +1,1 @@
-Welcome to the rfboot wiki!
+Navigate to the sidebar on thr right to view help topics
