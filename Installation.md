@@ -2,7 +2,7 @@
 In order to use rfboot succesfully there are quite a few steps initially but after that
 the process is simple.
 You need to:
-- Install the apropriate software and tools in your PC
+- Install the apropriate software and tools in your PC[link](https://github.com/pkarsy/rfboot/wiki/Installation#software)
 - Build the usb2rf module (Connects to a USB port of the PC) 
 - Build your target module(your project) with rfboot as bootloader
 
