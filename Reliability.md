@@ -19,7 +19,7 @@ genarates such a mechanism in the .ino file. Also the rfboot examples contain th
 As long as this mechanism works, we can upload code to the device literally thousands of
 times, without any need to even touch the device. if however the device for some reason
 stops responding to the reset request, then it is impossible to reprogram it remotely.
-We need to access the reset button (we need to go to the roof !).
+We need to access the reset button (we need to go to the roof for example).
 
 rfboot avoids this type of failure with the following precautions :
 
@@ -27,7 +27,7 @@ rfboot avoids this type of failure with the following precautions :
 
 - At the event of a power loss or MCU reset while programming, when the power comes back rfboot
 will detect the corrupted code and stays waiting for new firmware. When -eventually- the upload
-process finishes correctly, only then rfboot gives control to the application
+process finishes correctly, only then rfboot gives control to the application.
 
 - If the upload process is finished correctly but some packet arrived with some wrong bytes, rfboot
 will detect that the flashed firmware does not have correct CRC, and of course it does not start the application.
@@ -37,7 +37,7 @@ It is waiting for new firmware.
 application is malfunctioning, watchdog timer will eventually reset the device allowing to reprogram it.
 **Note: If the malfunctioning code happens to reset the watchdog periodically, then you are locked out.
 Always test the firmware before uploading in the field.**
-Generally it is a good idea to have the reset (or power) button accessible, for occasional use
+Generally it is a good idea to have the reset (or power) button accessible, for occasional use.
 
 - Every time rftool creates a new empty project, gives unique channel, syncword, and XTEA
 key to the project. This is in turn makes it impossible to send the code to the wrong device. 
