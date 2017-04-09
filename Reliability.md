@@ -1,4 +1,4 @@
-In the following section lets imagine a electronic project wich is cumbersome
+In the following section lets imagine a electronic project wich is problematic
 to attach wires such as a **weathering station on the roof** a **quadcopter**
 or a **model boat on a pool**. We use the cc1101 chip
 to communicate with our  project, but we also want to update the code via the same RF link.
@@ -41,5 +41,4 @@ Generally it is a good idea to have the reset (or power) button accessible, for 
 
 - Every time rftool creates a new empty project, gives unique channel, syncword, and XTEA
 key to the project. This is in turn makes it impossible to send the code to the wrong device. 
-Even if we work in parallel with multiple modules, the code always goes to the correct MCU. One
-of the video tutorials shows exactly this.
+Even if we work in parallel with multiple modules, the code always goes to the correct MCU.
