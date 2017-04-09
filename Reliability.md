@@ -10,7 +10,7 @@ Here is explained what rfboot does to accomplish this job
 At first, a bootloader runs only at power on or after a MCU Reset. The aproach we take here is
 that the application must implement a mechanism to software reset the MCU, whenever
 we need to update the firmware. A simple solution is to listen for incoming RF packets.
-When a incoming packet contains exactly the string ie "Reset" then the application resets
+When an incoming packet contains exactly the string ie "Reset" then the application resets
 the device giving control to rfboot.
 
 The rftool utility, whenever creates a new empty project with **"rftool create ProjName"**
