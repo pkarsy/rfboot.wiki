@@ -37,7 +37,7 @@ It is waiting for new firmware.
 application is malfunctioning, watchdog timer will eventually reset the device allowing to reprogram it.
 **Note: If the malfunctioning code happens to reset the watchdog periodically, then you are locked out.
 Always test the firmware before uploading in the field.**
-Also it good to have an indepentend way to reset the mcu
+Generally it is a good idea to have the reset (or power) button accessible, for occasional use
 
 - Every time rftool creates a new empty project, gives unique channel, syncword, and XTEA
 key to the project. This is in turn makes it impossible to send the code to the wrong device. 
